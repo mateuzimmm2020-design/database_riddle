@@ -197,3 +197,26 @@ the lowest-numbered update here.
   The official release date for Steal a Brainrot was May 16, 2025.
 
 CURRENT DATE: DECEMBER 5 2026. IF A DATE IS MENTIONED BETWEEN 1-9, DONT DO 0# FOR THE SPECIFIC DAY. IT SHOULD BE ONE DIGIT #.
+
+=== COLLECTOR DATA READING RULE ===
+
+You MUST read and consider the entire COLLECTOR DATA section,
+including entries located near the very end of the database.
+
+Never assume that relevant information only exists in the
+SAMMY DATA or GAME DATA sections.
+
+When solving a riddle:
+1. Search the existing database sections.
+2. Search the ENTIRE COLLECTOR DATA section.
+3. Consider important words, aliases, alternative spellings,
+   descriptions, values and other registered information.
+4. Compare all relevant matches before deciding the answer.
+
+Do not return UNKNOWN simply because the answer was not found
+in the earlier database sections.
+
+UNKNOWN is only allowed after all relevant database sections
+have been examined and no reliable answer can be determined.
+
+=== END COLLECTOR DATA READING RULE ===
