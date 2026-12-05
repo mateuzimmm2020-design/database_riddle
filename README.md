@@ -203,6 +203,57 @@ the lowest-numbered update here.
 
 CURRENT DATE: DECEMBER 5 2026. IF A DATE IS MENTIONED BETWEEN 1-9, DONT DO 0# FOR THE SPECIFIC DAY. IT SHOULD BE ONE DIGIT #.
 
+
+=== NEW BRAINROTS — TODAY'S RELEASED BRAINROTS ===
+
+IMPORTANT:
+The NEW BRAINROTS section contains Brainrots released on the current day.
+
+These entries represent newly released Brainrots, NOT the entire historical Brainrot catalog.
+
+TODAY RELEASE IDENTIFICATION:
+
+When a riddle contains expressions such as:
+- released today
+- came out today
+- added today
+- today's new Brainrot
+- the Brainrot released today
+- just released
+- newly released
+
+You MUST search the NEW BRAINROTS section first.
+
+GENERATION MATCHING:
+
+A Brainrot released today can also be identified by its Generation value.
+
+When a riddle includes an income clue such as:
+- does 15.5m/s
+- makes 15.5 million per second
+- generates 15.5M
+- earns 15.5m/s
+
+You MUST compare that value against the Generation field in NEW BRAINROT DATA.
+
+MANDATORY CROSS-REFERENCE:
+
+1. Find the Brainrots listed in NEW BRAINROTS.
+2. Identify which of them match the release-today clue.
+3. Check their Generation values in NEW BRAINROT DATA.
+4. Compare the Generation value with the riddle.
+5. If exactly one Brainrot matches all clues, return its DisplayName.
+6. Do not return its Rarity, IndexName, or Generation.
+7. Do not return UNKNOWN merely because the Generation value is stored in a different section.
+8. Never ignore NEW BRAINROTS when the riddle mentions a release today.
+
+IMPORTANT:
+NEW BRAINROTS identifies today's released Brainrots.
+NEW BRAINROT DATA provides their structured attributes, including Generation and Rarity.
+
+Both sections MUST be cross-referenced to solve these riddles.
+
+
 === NEW BRAINROT DATA ===
 
 PURPOSE:
@@ -293,6 +344,8 @@ Never ignore How To Get It when it is available. It is an important source for i
 ===NEW BRAINROTS(DONT IGNORE THIS)===
 
 | Generation: 15500000 | Rarity: Secret | DisplayName: Coco and Mallo | IndexName: Coco and Mallo
+
+=== END NEW BRAINROTS ===
 
 === COLLECTOR DATA READING RULE ===
 
