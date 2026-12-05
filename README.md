@@ -208,7 +208,7 @@ You MUST read and consider the ENTIRE NEW BRAINROT DATA section before answering
 
 DATA FORMAT:
 Each Brainrot is registered using:
-| Generation: VALUE | Rarity: VALUE | DisplayName: VALUE | IndexName: VALUE
+| Generation: VALUE | Rarity: VALUE | DisplayName: Real Name Of The Brainrot | IndexName: VALUE
 
 FIELD RULES:
 
@@ -216,7 +216,7 @@ FIELD RULES:
 
 - This is the REAL and OFFICIAL DISPLAY NAME of the Brainrot.
 - ALWAYS use DisplayName as the answer name.
-- Never replace it with IndexName when both fields are different.
+- Never replace it with IndexName and Rarity when both fields are different.
 
 2. Generation:
 
