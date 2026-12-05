@@ -198,6 +198,9 @@ the lowest-numbered update here.
 
 CURRENT DATE: DECEMBER 5 2026. IF A DATE IS MENTIONED BETWEEN 1-9, DONT DO 0# FOR THE SPECIFIC DAY. IT SHOULD BE ONE DIGIT #.
 
+=== NEW BRAINROT DATA(DONT IGNORE THIS)===
+| Generation: 15500000 | Rarity: Secret | DisplayName: Coco and Mallo | IndexName: Coco and Mallo
+
 === COLLECTOR DATA READING RULE ===
 
 You MUST read and consider the entire COLLECTOR DATA section,
