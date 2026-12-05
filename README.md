@@ -341,7 +341,7 @@ Never ignore How To Get It when it is available. It is an important source for i
 
 === END NEW BRAINROT DATA ===
 
-===NEW BRAINROTS(DONT IGNORE THIS)===
+=== NEW BRAINROTS ===
 
 | Generation: 15500000 | Rarity: Secret | DisplayName: Coco and Mallo | IndexName: Coco and Mallo
 
