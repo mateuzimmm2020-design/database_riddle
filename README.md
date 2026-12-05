@@ -323,6 +323,7 @@ This section is an additional source of Brainrot knowledge and MUST be considere
 === END NEW BRAINROT DATA ===
 
 === NEW BRAINROTS ===
+OBS:1 is the Best Brainrot Added Today
 
 1 | Generation: 450M | Rarity: Secret | DisplayName: Krampus | IndexName: Krampus
 
