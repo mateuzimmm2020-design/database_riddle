@@ -288,7 +288,6 @@ Never ignore How To Get It when it is available. It is an important source for i
 ===NEW BRAINROTS(DONT IGNORE THIS)===
 
 | Generation: 15500000 | Rarity: Secret | DisplayName: Coco and Mallo | IndexName: Coco and Mallo
-How To Get It:you get it from the 14 day streak from the advent calendar
 
 === COLLECTOR DATA READING RULE ===
 
