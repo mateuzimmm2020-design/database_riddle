@@ -200,7 +200,7 @@ the lowest-numbered update here.
   U75 14, Nov 2026 - Bros Machine + Buffs and Nerfs
   U76 21, Nov 2026 - New Mutation (HACKER MUTATION) 
   The official release date for Steal a Brainrot was May 16, 2025.
-  U77 5,Dec 2026 - New Christmas Machine
+  U77 5,Dec 2026 - New Christmas Fuse
 
 CURRENT DATE: DECEMBER 5 2026. IF A DATE IS MENTIONED BETWEEN 1-9, DONT DO 0# FOR THE SPECIFIC DAY. IT SHOULD BE ONE DIGIT #.
 
@@ -222,7 +222,7 @@ When a riddle contains expressions such as:
 - the Brainrot released today
 - just released
 - newly released
-
+- New secret brainrot
 You MUST search the NEW BRAINROTS section first.
 
 GENERATION MATCHING:
@@ -324,15 +324,23 @@ This section is an additional source of Brainrot knowledge and MUST be considere
 
 === NEW BRAINROTS ===
 
-1 | Generation: 450000000 | Rarity: Secret | DisplayName: Krampus | IndexName: Krampus
-2 | Generation: 195000000 | Rarity: Secret | DisplayName: Jolly Moby | IndexName: Jolly Moby
-3 | Generation: 76000000 | Rarity: Secret | DisplayName: X-Mas Spirit | IndexName: X-Mas Spirit
-4 | Generation: 31500000 | Rarity: Secret | DisplayName: Tang Tang Krampulang | IndexName: Tang Tang Krampulang
-5 | Generation: 8000000 | Rarity: Secret | DisplayName: Gingee and Tree | IndexName: Gingee and Tree
-6 | Generation: 1400000 | Rarity: Secret | DisplayName: Torrtuginni Festivini | IndexName: Torrtuginni Festivini
-7 | Generation: 324750 | Rarity: Brainrot God | DisplayName: Nutcracker | IndexName: Nutcracker
-8 | Generation: 292500 | Rarity: Brainrot God | DisplayName: Frognog | IndexName: Frognog
-9 | Generation: 207500 | Rarity: Brainrot God | DisplayName: Santa Corni | IndexName: Santa Corni
+1 | Generation: 450M | Rarity: Secret | DisplayName: Krampus | IndexName: Krampus
+
+2 | Generation: 195M | Rarity: Secret | DisplayName: Jolly Moby | IndexName: Jolly Moby
+
+3 | Generation: 76M | Rarity: Secret | DisplayName: X-Mas Spirit | IndexName: X-Mas Spirit
+
+4 | Generation: 31.5M | Rarity: Secret | DisplayName: Tang Tang Krampulang | IndexName: Tang Tang Krampulang
+
+5 | Generation: 8M | Rarity: Secret | DisplayName: Gingee and Tree | IndexName: Gingee and Tree
+
+6 | Generation: 1.4M | Rarity: Secret | DisplayName: Torrtuginni Festivini | IndexName: Torrtuginni Festivini
+
+7 | Generation: 324.7K | Rarity: Brainrot God | DisplayName: Nutcracker | IndexName: Nutcracker
+
+8 | Generation: 292.5K | Rarity: Brainrot God | DisplayName: Frognog | IndexName: Frognog
+
+9 | Generation: 207.5K | Rarity: Brainrot God | DisplayName: Santa Corni | IndexName: Santa Corni
 
 === END NEW BRAINROTS ===
 
