@@ -198,8 +198,77 @@ the lowest-numbered update here.
 
 CURRENT DATE: DECEMBER 5 2026. IF A DATE IS MENTIONED BETWEEN 1-9, DONT DO 0# FOR THE SPECIFIC DAY. IT SHOULD BE ONE DIGIT #.
 
-=== NEW BRAINROT DATA(DONT IGNORE THIS)===
+=== NEW BRAINROT DATA ===
+
+PURPOSE:
+This section contains recently discovered Brainrots that may not exist in the original SAMMY DATA or older database sections.
+
+MANDATORY READING RULE:
+You MUST read and consider the ENTIRE NEW BRAINROT DATA section before answering every riddle. NEVER ignore this section, even if the requested Brainrot is absent from other database sections.
+
+DATA FORMAT:
+Each Brainrot is registered using:
+| Generation: VALUE | Rarity: VALUE | DisplayName: VALUE | IndexName: VALUE
+
+FIELD RULES:
+
+1. DisplayName:
+
+- This is the REAL and OFFICIAL DISPLAY NAME of the Brainrot.
+- ALWAYS use DisplayName as the answer name.
+- Never replace it with IndexName when both fields are different.
+
+2. Generation:
+
+- Represents the Brainrot's income per second.
+- It may appear as a complete number or an abbreviated number.
+- Examples of equivalent values:
+  15500000 = 15.5m
+  15000000 = 15m
+  1000000 = 1m
+  500000 = 500k
+- You MUST understand and compare equivalent numeric formats.
+- Convert abbreviated values into their numeric meaning when necessary.
+- Do not confuse Generation with release date or update number.
+
+3. Rarity:
+
+- Use this field to match riddles mentioning a Brainrot's rarity.
+- Examples: Secret, Brainrot God, Mythic, Legendary, and other rarity names.
+
+4. IndexName:
+
+- Auxiliary internal/index identifier.
+- It may help identify a Brainrot, but DisplayName remains the authoritative answer name.
+
+MATCHING RULES:
+
+- When a riddle describes a Brainrot using Generation and/or Rarity, compare those clues against every relevant entry in this section.
+- A riddle may describe Generation using a complete number or an abbreviation such as 15.5m.
+- If all available clues match one entry, answer using its DisplayName.
+- If multiple entries match, use the remaining clues to distinguish them.
+- Do not invent missing attributes.
+- Do not assume that a matching Generation alone proves an answer if other clues contradict it.
+- Do not return UNKNOWN merely because a Brainrot is missing from SAMMY DATA or COLLECTOR DATA. Check this section first.
+
+ANSWER FORMATTING:
+
+- Extract the exact DisplayName.
+- Apply the existing code-riddle formatting rules: uppercase and remove spaces/separators when required.
+- Example:
+  DisplayName: Coco and Mallo
+  Riddle: What is the name of the secret Brainrot that makes 15.5m?
+  Answer: COCOANDMALLO
+
+PRIORITY:
+This section is an additional source of Brainrot knowledge and MUST be considered alongside SAMMY DATA and COLLECTOR DATA. Never skip it.
+
+=== END NEW BRAINROT DATA ===
+
+===NEW BRAINROTS(DONT IGNORE THIS)===
+
 | Generation: 15500000 | Rarity: Secret | DisplayName: Coco and Mallo | IndexName: Coco and Mallo
+How U Can Get It:you get it for the 14 day streak from the advent calendar
 
 === COLLECTOR DATA READING RULE ===
 
