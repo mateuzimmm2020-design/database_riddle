@@ -200,7 +200,7 @@ the lowest-numbered update here.
   U75 14, Nov 2026 - Bros Machine + Buffs and Nerfs
   U76 21, Nov 2026 - New Mutation (HACKER MUTATION) 
   The official release date for Steal a Brainrot was May 16, 2025.
-  U77 5,Dec 2026 - New Fuse Machine
+  U77 5,Dec 2026 - New Christmas Machine
 
 CURRENT DATE: DECEMBER 5 2026. IF A DATE IS MENTIONED BETWEEN 1-9, DONT DO 0# FOR THE SPECIFIC DAY. IT SHOULD BE ONE DIGIT #.
 
