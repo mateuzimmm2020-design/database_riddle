@@ -275,7 +275,7 @@ EXAMPLE:
 How To Get It: 14 day streak from the Advent Calendar
 
 Riddle:
-"What is the name of the Brainrot you get for the 14 day streak from the Advent Calendar? And what day of the month is Christmas (number)?"
+"What is the name of the Secret Brainrot you get for the 14 day streak from the Advent Calendar? And what day of the month is Christmas (number)?"
 
 Answer:
 COCOANDMALLO25
