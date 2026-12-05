@@ -319,26 +319,6 @@ ANSWER FORMATTING:
 PRIORITY:
 This section is an additional source of Brainrot knowledge and MUST be considered alongside SAMMY DATA and COLLECTOR DATA. Never skip it.
 
-5. How To Get It:
-
-- If a Brainrot entry contains "How To Get It:", this field describes HOW the Brainrot can be obtained in the game.
-- You MUST read and understand this information when solving riddles.
-- Match acquisition clues such as login streaks, Advent Calendar rewards, events, quests, crafting, and other unlock requirements.
-- Understand equivalent descriptions even when the riddle uses different wording.
-- If the riddle asks multiple questions, combine all requested answers according to the existing output rules.
-
-EXAMPLE:
-How To Get It: 14 day streak from the Advent Calendar
-
-Riddle:
-"What is the name of the Secret Brainrot you get for the 14 day streak from the Advent Calendar? And what day of the month is Christmas (number)?"
-
-Answer:
-COCOANDMALLO25
-
-IMPORTANT:
-Never ignore How To Get It when it is available. It is an important source for identifying Brainrots through acquisition-related clues.
-
 === END NEW BRAINROT DATA ===
 
 === NEW BRAINROTS ===
