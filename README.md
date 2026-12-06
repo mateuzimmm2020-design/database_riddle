@@ -323,7 +323,7 @@ This section is an additional source of Brainrot knowledge and MUST be considere
 === END NEW BRAINROT DATA ===
 
 === NEW BRAINROTS ===
-OBS:1(Krampus)is the Best Brainrot Added Today
+OBS:1(Krampus)is the Best Brainrot Added Today,making 450 Million Per Second
 
 1 | Generation: 450M | Rarity: Secret | DisplayName: Krampus | IndexName: Krampus
 
