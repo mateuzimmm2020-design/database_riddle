@@ -323,25 +323,6 @@ This section is an additional source of Brainrot knowledge and MUST be considere
 === END NEW BRAINROT DATA ===
 
 === NEW BRAINROTS ===
-OBS:1(Krampus)is the Best Brainrot Added Today,making 450 Million Per Second
-
-1 | Generation: 450M | Rarity: Secret | DisplayName: Krampus | IndexName: Krampus
-
-2 | Generation: 195M | Rarity: Secret | DisplayName: Jolly Moby | IndexName: Jolly Moby
-
-3 | Generation: 76M | Rarity: Secret | DisplayName: X-Mas Spirit | IndexName: X-Mas Spirit
-
-4 | Generation: 31.5M | Rarity: Secret | DisplayName: Tang Tang Krampulang | IndexName: Tang Tang Krampulang
-
-5 | Generation: 8M | Rarity: Secret | DisplayName: Gingee and Tree | IndexName: Gingee and Tree
-
-6 | Generation: 1.4M | Rarity: Secret | DisplayName: Torrtuginni Festivini | IndexName: Torrtuginni Festivini
-
-7 | Generation: 324.7K | Rarity: Brainrot God | DisplayName: Nutcracker | IndexName: Nutcracker
-
-8 | Generation: 292.5K | Rarity: Brainrot God | DisplayName: Frognog | IndexName: Frognog
-
-9 | Generation: 207.5K | Rarity: Brainrot God | DisplayName: Santa Corni | IndexName: Santa Corni
 
 === END NEW BRAINROTS ===
 
